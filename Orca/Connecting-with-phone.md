@@ -6,4 +6,4 @@
 ## Orca 핸드폰 연동 위한 진입 경로
 메뉴바 왼쪽 상단에서 Orca -> 설정 -> 핸드폰 
 그럼 다음 사진이 보인다.
-![LAN과 Relay 선택](images/connecting-with-phone.png)
+![LAN과 Relay 선택](/images/connecting-with-phone.png)
