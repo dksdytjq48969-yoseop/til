@@ -6,3 +6,8 @@
 
 ## Orca
 - [Orca 핸드폰 연동](Orca/Connecting-with-phone.md)
+
+<br>
+
+## github
+- [github에서 기본적인 글 작성 방법](github/writing-basics-in-github.md)
