@@ -4,4 +4,4 @@
 
 
 ## Orca
-- [Orca 핸드폰 연동](Orca/Connecting-with-phone)
+- [Orca 핸드폰 연동](Orca/Connecting-with-phone.md)
