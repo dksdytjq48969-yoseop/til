@@ -4,7 +4,7 @@
 <br> <br>
 
 ## context-engineering
-- [AI로 개발 팁-로렌탄 설명 내식대로 해석](
+- [AI로 개발 팁-로렌탄 설명 내식대로 해석](context-engineering/ai-development-tips-byLaurenTan.md)
 
 ## data-structure
 - [자료구조 array와 linked list](data-structure/array-linkedList.md)
